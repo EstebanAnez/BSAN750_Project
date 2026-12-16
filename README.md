@@ -59,7 +59,7 @@ flowchart LR
 
 ## Try it in two minutes
 
-1. Open the [live app](https://glassbox-bsan750.streamlit.app). On the free hosting tier the app sleeps when nobody uses it, so the first visit can take about 30 seconds.
+1. Open the [live app](https://glassbox-bsan750.streamlit.app). It runs on Streamlit's free tier, which puts apps to sleep when nobody visits. If you see *"This app has gone to sleep"*, click **Yes, get this app back up!** and give it about a minute.
 2. Click **Start with the example**: 119,390 real bookings at two hotels in Portugal, with the question *which bookings will be cancelled?*
 3. In step 1, under *When would you use the prediction?*, make sure these five are marked as not known yet: **Parking spaces**, **Room type given** (not *Room type booked*), **Changes to the booking**, **Special requests** and **Days on waiting list**. The hotel only learns these after the booking comes in. Glassbox pre-selects *Parking spaces* from the data, and the AI coach suggests others.
 4. Click **Save and continue**, then **Train the models**. Online, training takes a minute or two the first time and is instant after that.
